@@ -865,5 +865,4 @@ are documented in:
 
 **Osman Berk An**
 
-Developed as part of the Sezzle Junior Software Engineer
-take-home assignment.
+Developed as part of the take-home assignment.
