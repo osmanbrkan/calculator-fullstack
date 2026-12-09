@@ -1,8 +1,7 @@
 # Forma — Calculation Workspace
 
 A responsive full-stack calculator built with React, TypeScript,
-and Go as part of the Sezzle Junior Software Engineer
-take-home assignment.
+and Go as part of assignment.
 
 Forma combines a clean and accessible calculator interface
 with a lightweight REST API. The goal is to make everyday
