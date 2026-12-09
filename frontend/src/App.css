@@ -1,0 +1,266 @@
+.app-shell {
+  max-width: 1100px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 0 32px;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  min-height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+}
+
+.brand-mark {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  background: var(--accent);
+  color: var(--accent-text);
+  font-size: 25px;
+  font-weight: 750;
+  letter-spacing: -2px;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.brand-name {
+  font-size: 26px;
+  font-weight: 750;
+  letter-spacing: -1.7px;
+  line-height: 1;
+}
+
+.brand-description {
+  margin-top: 4px;
+  font-size: 9px;
+  font-weight: 650;
+  letter-spacing: 1.5px;
+  color: var(--text-secondary);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 10px;
+}
+
+.app-main {
+  flex: 1;
+  padding: 18px 0 16px;
+}
+
+.app-intro {
+  margin-bottom: 18px;
+}
+
+.section-eyebrow {
+  display: block;
+  color: var(--text-secondary);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.app-intro h1 {
+  margin: 5px 0 5px;
+  font-size: clamp(28px, 4vw, 38px);
+  font-weight: 650;
+  line-height: 1.15;
+  letter-spacing: -1.8px;
+}
+
+.app-intro p {
+  max-width: 760px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 20px;
+  align-items: start;
+  width: 100%;
+}
+
+.app-footer {
+  padding: 14px 0;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  color: var(--text-secondary);
+  font-size: 11px;
+}
+
+.footer-brand {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+.footer-credits {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+/* Keyboard shortcut hints */
+.keyboard-hint {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin: 10px 0 0;
+  gap: 16px;
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.keyboard-shortcuts {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.keyboard-shortcuts > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.keyboard-hint kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  padding: 4px 7px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: var(--panel-bg);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+@media (max-width: 760px) {
+  .app-shell {
+    padding: 0 20px;
+  }
+
+  .app-header {
+    min-height: 68px;
+  }
+
+  .app-main {
+    padding: 18px 0 22px;
+  }
+
+  .app-intro {
+    margin-bottom: 18px;
+  }
+
+  .workspace {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .app-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-shell {
+    padding: 0 14px;
+  }
+
+  .app-header {
+    gap: 8px;
+  }
+
+  .header-actions {
+    gap: 6px;
+  }
+
+  .brand {
+    gap: 8px;
+  }
+
+  .brand-mark {
+    width: 36px;
+    height: 36px;
+    font-size: 23px;
+  }
+
+  .brand-name {
+    font-size: 24px;
+  }
+
+  .brand-description {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .app-intro h1 {
+    font-size: 29px;
+    letter-spacing: -1.5px;
+  }
+
+  .app-intro p {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  .app-shell {
+    padding: 0 10px;
+  }
+
+  .brand-description {
+    display: none;
+  }
+
+  .brand-name {
+    font-size: 22px;
+  }
+
+  .app-intro h1 {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 760px), (pointer: coarse) {
+  .keyboard-hint {
+    display: none;
+  }
+}

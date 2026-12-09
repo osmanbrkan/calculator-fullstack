@@ -1,0 +1,39 @@
+name: sezzle-calculator
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+
+    image: forma-backend:1.0
+
+    environment:
+      PORT: "8080"
+
+    ports:
+      - "127.0.0.1:8080:8080"
+
+    networks:
+      - forma-network
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+
+    image: forma-frontend:1.0
+
+    ports:
+      - "127.0.0.1:5173:80"
+
+    depends_on:
+      backend:
+        condition: service_healthy
+
+    networks:
+      - forma-network
+
+networks:
+  forma-network:
+    driver: bridge

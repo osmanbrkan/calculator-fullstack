@@ -1,0 +1,58 @@
+
+> frontend@0.0.0 test:coverage
+> vitest run --coverage
+
+
+ RUN  v5.1.2 /Users/osmanbrkan/Desktop/sezzle-calculator/frontend
+      Coverage enabled with v8
+
+ ✓ src/components/ApiStatus.test.tsx (7 tests) 50ms
+ ✓ src/hooks/useKeyboard.test.ts (48 tests) 88ms
+ ✓ src/components/ThemeToggle.test.tsx (7 tests) 101ms
+ ✓ src/hooks/useCalculator.test.ts (50 tests) 161ms
+ ✓ src/components/History.test.tsx (20 tests) 183ms
+ ✓ src/hooks/useHistory.test.ts (19 tests) 22ms
+ ✓ src/hooks/useApiHealth.test.ts (12 tests) 83ms
+ ✓ src/services/calculatorApi.test.ts (24 tests) 11ms
+ ✓ src/hooks/useTheme.test.ts (11 tests) 17ms
+ ✓ src/components/Calculator.test.tsx (39 tests) 599ms
+ ✓ src/utils/formatError.test.ts (21 tests) 3ms
+ ✓ src/App.test.tsx (15 tests) 650ms
+ ✓ src/utils/formatNumber.test.ts (12 tests) 2ms
+
+ Test Files  13 passed (13)
+      Tests  285 passed (285)
+   Start at  17:29:30
+   Duration  1.59s (environment 53%, tests 25%, setup 14%, worker 3%, import 3%, transform 2%)
+
+Environment  jsdom was created 13 times · 4.13s total, 53% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments
+
+ % Coverage report from v8
+-------------------|---------|----------|---------|---------|---------------------------------------------
+File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s                           
+-------------------|---------|----------|---------|---------|---------------------------------------------
+All files          |   94.07 |    93.49 |     100 |   95.34 |                                             
+ src               |   83.33 |      100 |     100 |   83.33 |                                             
+  App.tsx          |     100 |      100 |     100 |     100 |                                             
+  main.tsx         |       0 |      100 |     100 |       0 | 6                                           
+ src/components    |     100 |      100 |     100 |     100 |                                             
+  ApiStatus.tsx    |     100 |      100 |     100 |     100 |                                             
+  Calculator.tsx   |     100 |      100 |     100 |     100 |                                             
+  History.tsx      |     100 |      100 |     100 |     100 |                                             
+  ThemeToggle.tsx  |     100 |      100 |     100 |     100 |                                             
+ src/hooks         |   92.28 |    90.54 |     100 |   94.03 |                                             
+  useApiHealth.ts  |     100 |      100 |     100 |     100 |                                             
+  useCalculator.ts |   88.82 |    87.41 |     100 |   90.71 | 249-251,261-264,274,291-302,314,355,451,515 
+  useHistory.ts    |   96.42 |    93.75 |     100 |     100 | 59                                          
+  useKeyboard.ts   |   98.11 |    96.07 |     100 |     100 | 141-147                                     
+  useTheme.ts      |     100 |      100 |     100 |     100 |                                             
+ src/services      |     100 |      100 |     100 |     100 |                                             
+  calculatorApi.ts |     100 |      100 |     100 |     100 |                                             
+ src/types         |     100 |      100 |     100 |     100 |                                             
+  calculator.ts    |     100 |      100 |     100 |     100 |                                             
+ src/utils         |     100 |      100 |     100 |     100 |                                             
+  formatError.ts   |     100 |      100 |     100 |     100 |                                             
+  formatNumber.ts  |     100 |      100 |     100 |     100 |                                             
+-------------------|---------|----------|---------|---------|---------------------------------------------

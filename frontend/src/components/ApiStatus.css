@@ -1,0 +1,52 @@
+.api-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  
+    padding: 8px 12px;
+  
+    border: 1px solid var(--border);
+    border-radius: 999px;
+  
+    background: var(--panel-bg);
+    color: var(--text-secondary);
+  
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1;
+  
+    white-space: nowrap;
+  }
+  
+  .api-status-dot {
+    width: 8px;
+    height: 8px;
+  
+    flex-shrink: 0;
+    border-radius: 50%;
+  }
+  
+  .api-status--checking .api-status-dot {
+    background: #ca9a42;
+    box-shadow: 0 0 0 3px rgba(202, 154, 66, 0.12);
+  }
+  
+  .api-status--online .api-status-dot {
+    background: #369363;
+    box-shadow: 0 0 0 3px rgba(54, 147, 99, 0.12);
+  }
+  
+  .api-status--offline .api-status-dot {
+    background: #c44c43;
+    box-shadow: 0 0 0 3px rgba(196, 76, 67, 0.12);
+  }
+  
+  @media (max-width: 480px) {
+    .api-status {
+      padding: 7px 9px;
+      gap: 6px;
+      font-size: 11px;
+    }
+  }
+  

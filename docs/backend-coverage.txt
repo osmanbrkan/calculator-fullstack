@@ -1,0 +1,11 @@
+sezzle-calculator/backend/cmd/server/main.go:12:		main			0.0%
+sezzle-calculator/backend/cmd/server/main.go:29:		envOrDefault		100.0%
+sezzle-calculator/backend/cmd/server/main.go:38:		newServer		100.0%
+sezzle-calculator/backend/cmd/server/main.go:55:		corsMiddleware		100.0%
+sezzle-calculator/backend/internal/calculator/calculator.go:22:	Calculate		100.0%
+sezzle-calculator/backend/internal/handler/handler.go:16:	Calculate		100.0%
+sezzle-calculator/backend/internal/handler/handler.go:75:	Health			100.0%
+sezzle-calculator/backend/internal/handler/handler.go:88:	writeDecodeError	100.0%
+sezzle-calculator/backend/internal/handler/handler.go:101:	writeJSON		75.0%
+sezzle-calculator/backend/internal/handler/handler.go:111:	writeError		100.0%
+total:								(statements)		92.6%

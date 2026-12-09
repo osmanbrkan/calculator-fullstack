@@ -1,0 +1,137 @@
+:root {
+  font-family:
+    Inter, -apple-system, BlinkMacSystemFont,
+    'Segoe UI', sans-serif;
+
+  color-scheme: light;
+  color: var(--text-primary);
+  background: var(--page-bg);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+
+  --page-bg: #f2f3ed;
+  --panel-bg: #ffffff;
+
+  --text-primary: #203e32;
+  --text-secondary: #69776c;
+
+  --accent: #203e32;
+  --accent-hover: #315746;
+  --accent-text: #ffffff;
+
+  --border: #e0e5dc;
+
+  --display-bg: #e4ebe0;
+  --number-key: #f5f6f1;
+  --function-key: #eaece4;
+  --operator-key: #dce6d8;
+  --active-key: #b9cdb4;
+
+  --danger-bg: #f5e7e1;
+  --danger-text: #8e4a3b;
+
+  --focus-ring: #759b70;
+  --selection-bg: #c7d9c0;
+  --selection-text: #203e32;
+
+  --shadow:
+    0 10px 32px rgba(32, 62, 50, 0.06);
+
+  --radius-large: 20px;
+  --radius-medium: 12px;
+
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+/* Dark theme */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --page-bg: #111c17;
+  --panel-bg: #1c2b23;
+
+  --text-primary: #e1ecdf;
+  --text-secondary: #9caea0;
+
+  --accent: #b7d5b5;
+  --accent-hover: #cbe3c9;
+  --accent-text: #173025;
+
+  --border: #34483a;
+
+  --display-bg: #293e31;
+  --number-key: #29372e;
+  --function-key: #303f35;
+  --operator-key: #365043;
+  --active-key: #50745b;
+
+  --danger-bg: #442c29;
+  --danger-text: #f0b0a4;
+
+  --focus-ring: #a3c79f;
+  --selection-bg: #b7d5b5;
+  --selection-text: #173025;
+
+  --shadow:
+    0 10px 32px rgba(0, 0, 0, 0.18);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--page-bg);
+  color: var(--text-primary);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+::selection {
+  background: var(--selection-bg);
+  color: var(--selection-text);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
