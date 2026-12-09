@@ -195,4 +195,4 @@ than a complete or verbatim conversation transcript.
 
 Osman Berk An
 
-Sezzle Junior Software Engineer Take-Home Assignment
+
